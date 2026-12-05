@@ -147,7 +147,7 @@ not evidence about learning speed or improved policies.
 
 ## Which lags contribute to reward variance?
 
-`audit_covariance` returns exact finite-lag reward autocovariances and decomposes
+`audit_covariance` returns reward autocovariances at exact, finite lags and decomposes
 every stationary block variance into its diagonal and signed lag contributions.
 It keeps the existing stationary and discounted reports unchanged.
 
